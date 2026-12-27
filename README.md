@@ -1,34 +1,40 @@
-# Mi radio
+<p align="center">
+  <img src="imagen/icono-512.png" alt="EMG Records logo" width="220">
+</p>
 
-Emisora de radio personal para Windows. Emite tu propia música y se escucha en el navegador del ordenador o del móvil. Todos los dispositivos oyen lo mismo a la vez.
+<h1 align="center">EMG Records</h1>
 
-- Biblioteca con búsqueda, filtros por género y artista, y edición de títulos y géneros.
-- Cola de canciones y lista de canciones por conseguir.
-- Locutor opcional, con frases convertidas en audio en tu propio ordenador.
-- Se puede instalar como app en el móvil.
+<p align="center">A personal radio station for Windows that plays your own music.</p>
 
-No incluye música. Usa solo canciones que tengas derecho a escuchar.
+Listen in the browser on your computer or phone. Every device hears the same thing at the same time.
 
-## Instalación
+- Library with search, genre and artist filters, and title and genre editing.
+- Song queue, plus a wish list for songs you don't have yet.
+- Optional radio host, with lines turned into speech on your own computer.
+- Installable as an app on your phone.
 
-1. Instala [Python 3.12](https://www.python.org/downloads/) o posterior.
-2. Copia tus canciones en `musica/` (MP3, M4A, FLAC, OGG, OPUS o WAV). También se pueden añadir desde la página.
-3. Abre `Abrir radio.bat`. La primera vez descarga dos dependencias pequeñas.
+The interface and the host's lines are in Spanish. No music is included: only use songs you have the right to listen to.
 
-La radio queda en segundo plano en `http://127.0.0.1:8765`. Para apagarla: Configuración → «Apagar la radio».
+## Setup
 
-## En el móvil
+1. Install [Python 3.12](https://www.python.org/downloads/) or later.
+2. Copy your songs into `musica/` (MP3, M4A, FLAC, OGG, OPUS or WAV). You can also add them from the page.
+3. Open `Abrir radio.bat`. The first time, it downloads two small dependencies.
 
-Se usa [Tailscale](https://tailscale.com/), que conecta tus dispositivos por una red privada. La radio no se abre a la wifi ni a internet.
+The radio runs in the background at `http://127.0.0.1:8765`. To turn it off, go to **Configuración** (Settings) → **Apagar la radio** (Turn off the radio).
 
-1. Instala Tailscale en el ordenador y en el móvil, con la misma cuenta.
-2. En la radio del ordenador, pulsa «Escuchar en el móvil» y escanea el código.
-3. Para instalarla como app en Android, activa antes «HTTPS Certificates» en la [página DNS de Tailscale](https://login.tailscale.com/admin/dns).
+## On your phone
 
-## Locutor (opcional)
+The radio uses [Tailscale](https://tailscale.com/), which connects your devices over a private network. It is never exposed to your Wi-Fi or the internet.
 
-Las frases están en `locutor/guiones.txt`. Para convertirlas en audio hace falta un entorno de Python en `locutor/.venv` con el paquete `supertonic` y su modelo de voz en `locutor/modelo/`, que no se incluyen aquí. Después, abre `Preparar locutor.bat`. Sin esto, la radio funciona igual, sin locutor.
+1. Install Tailscale on your computer and phone, using the same account.
+2. On the computer, click **Escuchar en el móvil** (Listen on your phone) and scan the code.
+3. To install it as an app on Android, first enable HTTPS Certificates on the [Tailscale DNS page](https://login.tailscale.com/admin/dns).
 
-## Archivos privados
+## Radio host (optional)
 
-La radio crea en tu carpeta una clave de acceso, un certificado y tus listas. `.gitignore` solo permite subir los archivos del programa: si añades uno nuevo, inclúyelo en esa lista.
+The host's lines are in `locutor/guiones.txt`. Turning them into speech requires a Python environment in `locutor/.venv` with the `supertonic` package, and its voice model in `locutor/modelo/`. Neither is included here. Once they are in place, open `Preparar locutor.bat`. Without them, the radio works the same, just without a host.
+
+## Private files
+
+The radio creates an access key, a certificate and your lists inside its folder. `.gitignore` only lets the program's own files through, so if you add a new one, include it in that list.
