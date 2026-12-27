@@ -1,0 +1,98 @@
+# Guiones del locutor. Puedes corregirlos a mano.
+# Cada línea bajo un título es una locución distinta.
+# [cancion] Artista | Título   -> presenta esa canción
+# [artista] Artista            -> vale para cualquier canción suya sin presentación propia
+# [broma]                      -> bromas, anuncios y cuñas
+# <laugh> hace que se ría.
+# Después de cambiar algo, abre «Preparar locutor.bat».
+
+[cancion] Kase.O | Yemen
+Ahora Kase O, con Yemen. Sí, esta pide que pienses. Tranquilo, te espero. <laugh> Tengo toda la noche y tú, visto lo visto, también.
+
+[cancion] Kase.O | Mitad y mitad (con Najwa)
+Mitad y mitad, Kase O con Najwa. Como tus propósitos de año nuevo: la mitad olvidados y la otra mitad también.
+
+[cancion] Kase.O | Repartiendo Arte
+Repartiendo Arte. A ti no te ha tocado en el reparto, pero puedes escuchar. <laugh>
+
+[cancion] Violadores del Verso | Cantando
+Cantando, de Violadores del Verso. Por favor, no les acompañes. Ellos saben. Lo tuyo es otra disciplina, más cercana a la denuncia vecinal.
+
+[cancion] Violadores del Verso | No Somos Ciegos
+No Somos Ciegos. Sordos tampoco, así que deja de cantar encima.
+
+[cancion] La Raíz | Nos Volveremos a Ver
+Nos Volveremos a Ver, de La Raíz. Eso mismo te dijo alguien una vez. <laugh> Y aquí sigues, esperando con la radio puesta.
+
+[cancion] La Raíz | Radio Clandestina
+Radio Clandestina, de La Raíz. Me siento aludido. Emitimos desde una torre vieja, para una sola persona, sin licencia para caerle bien a nadie.
+
+[cancion] Mägo de Oz | Fiesta Pagana
+Fiesta Pagana. El momento de saltar por el salón como si tuvieras amigos invitados. <laugh> No se lo cuento a nadie.
+
+[cancion] Mägo de Oz | Molinos de Viento
+Molinos de Viento. Don Quijote veía gigantes; tú ves la pila de platos y decides que no existe. Cada loco con lo suyo.
+
+[cancion] Michael Jackson | Thriller
+Thriller. Música de terror, para quien no tenga bastante con mirar su cuenta del banco.
+
+[cancion] Michael Jackson | Beat It
+Beat It. Significa lárgate. No es una indirecta. <laugh> Bueno, un poco sí, que llevas mucho rato ahí sentado.
+
+[cancion] Michael Jackson | Smooth Criminal
+Smooth Criminal. Antes de intentar inclinarte como en el vídeo, piensa en tus dientes. Y en lo que cuesta un dentista.
+
+[cancion] Ska-P | Cannabis
+Cannabis, de Ska P. Yo solo pongo discos. Si de pronto te entra hambre y todo te hace gracia, será casualidad. <laugh>
+
+[cancion] Ska-P | Mis Colegas
+Mis Colegas, de Ska P. Dedicada a los tuyos, ese grupo de WhatsApp que lleva desde verano sin escribir.
+
+[cancion] System of a Down | Chop Suey!
+Chop Suey. La única canción en la que todo el mundo grita con total convicción una letra que se está inventando. Adelante, haz el ridículo.
+
+[artista] Kase.O
+Kase O. Rima más rápido de lo que tú inventas excusas, que ya es decir.
+Más Kase O. Toma nota: así suena alguien que sí ha terminado lo que empezó.
+
+[artista] Violadores del Verso
+Violadores del Verso. Sube eso, que en tu casa hace falta que alguien diga algo con sentido.
+Vienen Violadores del Verso. Tú calla y mueve el cuello, que es el único ejercicio que vas a hacer hoy.
+
+[artista] La Raíz
+La Raíz. Canciones para querer cambiar el mundo desde el sofá, sin quitarte el pijama. <laugh>
+Turno de La Raíz. Levanta el puño. No, el otro, el que no sujeta las patatas.
+
+[artista] Ska-P
+Ska P. Revolución a ritmo de trompeta. Luego mañana madrugas y le dices que sí a tu jefe. <laugh>
+Más Ska P. Salta, protesta y suda. Y después te duchas, por favor, que se nota desde la emisora.
+
+[artista] Michael Jackson
+Michael Jackson. Inténtalo con el paso lunar, anda. El suelo ya está acostumbrado a recibirte.
+Llega Michael Jackson. Bailar está permitido; grabarlo, por tu propia dignidad, no.
+
+[artista] Mägo de Oz
+Mägo de Oz. Violines y guitarras, para que fregar parezca una batalla medieval.
+
+[artista] System of a Down
+System of a Down. Si tienes una taza cerca, apártala. Y si tienes vecinos, despídete.
+
+[artista] Fernando Costa
+Fernando Costa. Pon cara de tipo duro. <laugh> No, esa es de estar estreñido. Déjalo, escucha y ya.
+
+[artista] Le Wanski
+Le Wanski. Música para sentirte en una cafetería de París con tu café soluble y tu camiseta con agujeros.
+
+[broma]
+Esto es EMG Records, la única emisora con un solo oyente. Los estudios de audiencia son muy sencillos: hoy eres líder y también el último. <laugh>
+Anuncio. ¿Cansado de tomar decisiones? Prueba Sofá Total. Te sientas un momento y apareces tres horas después, con migas y sin recuerdos.
+El parte del tiempo: fuera hace exactamente el tiempo que hace. Si quieres confirmarlo, hay una cosa llamada ventana. Sé que es duro.
+Anuncio. Gimnasio La Intención. Pagas la cuota, no vas nunca y te sientes deportista. Tú ya eres cliente de honor. <laugh>
+Consejo del día: si nadie te escribe, no es que seas aburrido. Bueno, puede que sea eso. Sube el volumen y no lo pienses.
+EMG Records. Sin anuncios de verdad, porque nadie ha querido pagar por llegar hasta ti. <laugh>
+Anuncio. Seguros La Excusa. Cubrimos llegadas tarde, mensajes sin contestar y ese cumpleaños que olvidaste. La excusa del tráfico, con recargo.
+Me piden que anime a la audiencia. Así que venga, audiencia: levántate. <laugh> No lo has hecho. Lo sé. Te conozco.
+Horóscopo para hoy. Los astros dicen que vas a dejar algo para mañana. No hacía falta mirar los astros, pero es mi trabajo.
+Aviso de la dirección: se recuerda al oyente que cantar con la ventana abierta está considerado, en varios barrios, un acto hostil.
+Anuncio. Funeraria El Último Tema. Elige hoy la canción de tu entierro, no vaya a ser que la escoja tu cuñado. <laugh>
+EMG Records, la radio que te acompaña. Porque alguien tenía que hacerlo, y los demás pusieron excusas.

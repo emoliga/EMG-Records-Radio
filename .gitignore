@@ -1,0 +1,29 @@
+# Se ignora todo y se permite solo lo de esta lista.
+# Asi una clave, una cancion o un archivo personal nuevo nunca se sube por descuido.
+/*
+!/.gitignore
+!/README.md
+!/CLAUDE.md
+!/Abrir radio.bat
+!/Preparar locutor.bat
+!/servidor.py
+!/guiones.py
+!/interfaz.html
+!/requirements.txt
+
+!/imagen/
+/imagen/*
+!/imagen/logo.png
+!/imagen/icono-192.png
+!/imagen/icono-512.png
+
+# La carpeta de musica se sube vacia
+!/musica/
+/musica/*
+!/musica/.gitkeep
+
+!/locutor/
+/locutor/*
+!/locutor/convertir.py
+!/locutor/muestras.py
+!/locutor/guiones.txt
